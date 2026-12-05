@@ -64,7 +64,7 @@ relegation-watch/
 ## Milestones
 
 - [x] **1. Hello world, live** — install Node.js and Git, create the Next.js app, push to GitHub, connect Vercel. *See:* the starter page at a `.vercel.app` address.
-- [ ] **2. First real data** — add the token to `.env.local` and show the Premier League's teams as a plain list. *See:* today's PL table, with no token in "View Source".
+- [x] **2. First real data** — add the token to `.env.local` and show the Premier League's teams as a plain list. *See:* today's PL table, with no token in "View Source".
 - [ ] **3. The rules and the maths** — add `leagues.ts` and `relegation.ts`; show the PL bottom 6 with their gaps. *See:* the gaps match the real table.
 - [ ] **4. All five leagues** — five cards, with the playoff place in the Bundesliga and Ligue 1. *See:* five working cards.
 - [ ] **5. Make it look good** — zone colours, a grid that works on phones, "Updated X min ago", the tie note. *See:* a polished dashboard on desktop and phone.
